@@ -1,0 +1,18 @@
+```json
+{
+  "expo": {
+    "name": "RoofPro",
+    "slug": "roofpro",
+    "scheme": "roofpro",
+    "sdkVersion": "51.0.0",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#0b0b0c" },
+    "updates": { "enabled": true },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#0b0b0c" } }
+  }
+}
+```
